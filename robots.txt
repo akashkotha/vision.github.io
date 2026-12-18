@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akashkotha.github.io/vision.github.io/sitemap.xml
